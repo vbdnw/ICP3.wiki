@@ -14,8 +14,9 @@
 * To begin, I generated an index.html file that contains the pictures that would be shown on the webpage, as well as references to the style sheet and 
   javasript file.
 * The style.css file is used to style the webpage, such as aligning rock, paper, and scissors pictures.
-* Later in javascript file i have added some classes and then i used if-else and now i also used random function and event listener based on this the 
- final results come as System loses or system wins or Its a draw!!
+* Later in javascript file i have added some classes and then i used if-else and now i also used random function and event listener based on the code
+* Then i have compared our choice which can be obtained by using getElementById function with the computer choice based on which the result will be displayed like whether we win,lose or a draw.
+
 ![](https://github.com/vbdnw/ICP3/blob/main/Task%201/Screenshots/Screenshot%20(296).png)
 ![](https://github.com/vbdnw/ICP3/blob/main/Task%201/Screenshots/Screenshot%20(297).png)
 ![](https://github.com/vbdnw/ICP3/blob/main/Task%201/Screenshots/Screenshot%20(298).png)
