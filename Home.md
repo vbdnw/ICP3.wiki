@@ -28,4 +28,14 @@
 
 ## Task 2
 # RWD
+* Create a page that looks like the below mockup
+* Download the starter code from here
+* Follow the TODO instructions in the 'input.html' file
+* Make the page responsive and check its responsiveness as the screen size increases or decreases
+* The font in the mockup looks different from what we have in the code now
+* Find the closest possible font to the one in the mockup and replace the existing font with it (Hint: Visit https://fonts.google.com/and look for * * 
+ "Play", "Rambla", "Lato", "Orbitron". One of them might be the font we need!)
+* Two colored squares and their respective hexadecimal numbers are given on the left side serve as only a reference for the colors used for the text 
+  content in the mockup
+* They are not a part of the final page that we build. Make the page as close as possible to the mockup. You can use your images, though.
 
