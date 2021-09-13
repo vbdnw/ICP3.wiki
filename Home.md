@@ -49,3 +49,11 @@
 * I've replaced the placeholder photos with new ones, and I've changed my name and occupation on the homepage.
 * As part of the Responsive web page, I've included three pictures for my projects, along with their GitHub links.
 
+![](https://github.com/vbdnw/ICP3/blob/main/Task%202/screenshots/Screenshot%20(1).png)
+![](https://github.com/vbdnw/ICP3/blob/main/Task%202/screenshots/Screenshot%20(2).png)
+![](https://github.com/vbdnw/ICP3/blob/main/Task%202/screenshots/Screenshot%20(3).png)
+![](https://github.com/vbdnw/ICP3/blob/main/Task%202/screenshots/Screenshot%20(4).png)
+![](https://github.com/vbdnw/ICP3/blob/main/Task%202/screenshots/Screenshot%20(5).png)
+![](https://github.com/vbdnw/ICP3/blob/main/Task%202/screenshots/Screenshot%20(6).png)
+![](https://github.com/vbdnw/ICP3/blob/main/Task%202/screenshots/Screenshot%20(7).png)
+
