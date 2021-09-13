@@ -26,7 +26,8 @@
 ![](https://github.com/vbdnw/ICP3/blob/main/Task%201/Screenshots/Screenshot%20(304).png)
 
 
-## Task 2
+# Task 2
+
 # RWD
 * Create a page that looks like the below mockup
 * Download the starter code from here
@@ -38,4 +39,13 @@
 * Two colored squares and their respective hexadecimal numbers are given on the left side serve as only a reference for the colors used for the text 
   content in the mockup
 * They are not a part of the final page that we build. Make the page as close as possible to the mockup. You can use your images, though.
+
+
+# Source code
+
+* I used Bootstrap to develop a responsive webpage, and the interface is seen below.
+* When I change the screen size, the website adjusts accordingly, and there is a vertical bar on the right side that allows me to scroll down to see the 
+  entire web page's contents.
+* I've replaced the placeholder photos with new ones, and I've changed my name and occupation on the homepage.
+* As part of the Responsive web page, I've included three pictures for my projects, along with their GitHub links.
 
